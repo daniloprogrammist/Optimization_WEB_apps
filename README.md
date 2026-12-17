@@ -18,6 +18,6 @@
 [Четвертая лабораторная работа по оптимизации Web приложений](https://github.com/daniloprogrammist/Optimization_WEB_apps/blob/main/lr4.md)
 
 # KM
-
+[KM2V2](https://github.com/daniloprogrammist/Optimization_WEB_apps/blob/main/KM2_VAR2_TechShop_Danila_Ryabchenkov_4ISIP-923.zip)
 # Учебная практика
   [Итоговый отчет](https://github.com/daniloprogrammist/Optimization_WEB_apps/blob/main/%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BE%D1%82%D1%87%D0%B5%D1%82_%D0%A3%D0%9F.09.02_%D0%A0%D1%8F%D0%B1%D1%87%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%B0.pdf)
