@@ -16,3 +16,7 @@
 [Третья лабораторная работа по оптимизации Web приложений](https://github.com/daniloprogrammist/Optimization_WEB_apps/blob/main/sitemap.md)
 
 [Четвертая лабораторная работа по оптимизации Web приложений](https://github.com/daniloprogrammist/Optimization_WEB_apps/blob/main/lr4.md)
+
+# KM
+
+# Учебная практика
